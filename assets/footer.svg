@@ -1,30 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 80" width="100%" height="80">
-  <defs>
-    <linearGradient id="footer-grad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#155e75" stop-opacity="0" />
-      <stop offset="30%" stop-color="#22d3ee" stop-opacity="0.8" />
-      <stop offset="50%" stop-color="#38bdf8" stop-opacity="1" />
-      <stop offset="70%" stop-color="#22d3ee" stop-opacity="0.8" />
-      <stop offset="100%" stop-color="#155e75" stop-opacity="0" />
-    </linearGradient>
-    <filter id="f-glow">
-      <feGaussianBlur stdDeviation="4" result="blur" />
-      <feMerge>
-        <feMergeNode in="blur" />
-        <feMergeNode in="SourceGraphic" />
-      </feMerge>
-    </filter>
-  </defs>
-
-  <!-- Glowing Neon Divider Line -->
-  <line x1="50" y1="20" x2="850" y2="20" stroke="url(#footer-grad)" stroke-width="2" filter="url(#f-glow)" />
-
-  <!-- Center Diamond & Tech Mark -->
-  <polygon points="450,15 456,20 450,25 444,20" fill="#22d3ee" filter="url(#f-glow)" />
-  <circle cx="430" cy="20" r="2" fill="#22d3ee" />
-  <circle cx="470" cy="20" r="2" fill="#22d3ee" />
-
-  <text x="450" y="52" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="600" fill="#64748b" letter-spacing="2">
-    CRAFTED WITH PASSION BY <tspan fill="#22d3ee">SHIVRAJ KHANDEKAR</tspan> &#8226; &#169; 2026
-  </text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 92" width="1000" height="92" role="img" aria-labelledby="title">
+<title id="title">Crafted with passion by Shivraj Khandekar</title>
+<defs><linearGradient id="line" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#22d3ee" stop-opacity="0"/><stop offset=".5" stop-color="#8b5cf6"/><stop offset="1" stop-color="#22d3ee" stop-opacity="0"/></linearGradient><filter id="glow"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+<style>.f{font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}.pulse{animation:pulse 2.8s ease-in-out infinite}.dash{stroke-dasharray:7 12;animation:dash 14s linear infinite}@keyframes pulse{0%,100%{opacity:.55}50%{opacity:1}}@keyframes dash{to{stroke-dashoffset:-250}}</style>
+<path d="M70 24H930" stroke="url(#line)" stroke-width="2" filter="url(#glow)"/>
+<path d="M70 24H930" stroke="#67e8f9" stroke-opacity=".35" stroke-width="1" class="dash"/>
+<path d="M500 17L507 24 500 31 493 24Z" fill="#67e8f9" filter="url(#glow)" class="pulse"/>
+<circle cx="470" cy="24" r="2.5" fill="#a78bfa"/><circle cx="530" cy="24" r="2.5" fill="#a78bfa"/>
+<text x="500" y="62" text-anchor="middle" class="f" font-size="12" font-weight="650" letter-spacing="2" fill="#94a3b8">CRAFTED WITH PASSION BY <tspan fill="#67e8f9">SHIVRAJ KHANDEKAR</tspan></text>
+<text x="500" y="81" text-anchor="middle" class="f" font-size="10" font-weight="600" letter-spacing="1.5" fill="#64748b">BUILD • CREATE • KEEP LEARNING  ·  © 2026</text>
 </svg>
