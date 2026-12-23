@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Shivraj-33">
+  <a href="https://github.com/Shivraj-33" target="_blank">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=2800&pause=1000&color=22D3EE&center=true&vCenter=true&multiline=false&width=620&height=42&lines=Hi%20there!%20I'm%20Shivraj%20Khandekar%20%F0%9F%91%8B;B.Tech%20CSE%20Student%20%F0%9F%8E%93;Full-Stack%20Web%20%26%20Mobile%20App%20Builder%20%F0%9F%92%BB;AI%20%26%20Machine%20Learning%20Explorer%20%F0%9F%A4%96;Learning%20by%20building%2C%20one%20commit%20at%20a%20time%20%E2%9A%A1" width="100%" style="max-width: 620px;" alt="Typing SVG" />
   </a>
 </p>
@@ -21,7 +21,7 @@
     <img src="https://img.shields.io/badge/Portfolio-Visit-0891B2?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=0a0a0a" alt="Portfolio" />
   </a>
   &nbsp;
-  <a href="mailto:shivrajkhandekar33@gmail.com">
+  <a href="mailto:shivrajkhandekar33@gmail.com" target="_blank">
     <img src="https://img.shields.io/badge/Email-Contact-0891B2?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0a0a0a" alt="Email" />
   </a>
   &nbsp;
@@ -112,28 +112,28 @@
 
 <p align="center"><b>Core Programming Languages</b></p>
 <p align="center">
-  <a href="https://skillicons.dev">
+  <a href="https://skillicons.dev" target="_blank">
     <img src="https://skillicons.dev/icons?i=cpp,java,py,js,ts,html,css&theme=dark" width="100%" style="max-width: 420px;" alt="Languages" />
   </a>
 </p>
 
 <p align="center"><b>Frontend & Mobile Development</b></p>
 <p align="center">
-  <a href="https://skillicons.dev">
+  <a href="https://skillicons.dev" target="_blank">
     <img src="https://skillicons.dev/icons?i=react,angular,flutter,androidstudio,tailwind,bootstrap&theme=dark" width="100%" style="max-width: 380px;" alt="Frontend and Mobile" />
   </a>
 </p>
 
 <p align="center"><b>Backend, Cloud & Databases</b></p>
 <p align="center">
-  <a href="https://skillicons.dev">
+  <a href="https://skillicons.dev" target="_blank">
     <img src="https://skillicons.dev/icons?i=spring,nodejs,express,mongodb,mysql,firebase,aws&theme=dark" width="100%" style="max-width: 420px;" alt="Backend and Databases" />
   </a>
 </p>
 
 <p align="center"><b>AI, Data Science, Hardware & DevOps</b></p>
 <p align="center">
-  <a href="https://skillicons.dev">
+  <a href="https://skillicons.dev" target="_blank">
     <img src="https://skillicons.dev/icons?i=opencv,arduino,git,github,postman,linux,figma&theme=dark" width="100%" style="max-width: 420px;" alt="Tools and AI" />
   </a>
 </p>
@@ -212,7 +212,7 @@
 </tr>
 <tr>
 <td align="center" width="220" style="padding: 16px;" colspan="2">
-  <a href="mailto:shivrajkhandekar33@gmail.com">
+  <a href="mailto:shivrajkhandekar33@gmail.com" target="_blank">
     <img src="https://skillicons.dev/icons?i=gmail" width="60" height="60" alt="Gmail" />
     <br /><br />
     <img src="https://img.shields.io/badge/Email-Contact_Me-0891B2?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0a0a0a" alt="Email" />
