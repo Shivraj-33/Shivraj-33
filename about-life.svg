@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="540" viewBox="0 0 1000 540" role="img" aria-label="About Life — capabilities and interests carousel: Coding &amp; Software Development, Cybersecurity &amp; Ethical Hacking, Online Gaming">
+  <!--
+    ABOUT-LIFE — capabilities beside a three-slide interests carousel.
+    SELF-CONTAINED: no external requests, no JavaScript, CSS animations only, reduced-motion aware.
+    STATIC-SAFE: default state shows slide 1 fully readable; carousel only runs in a live renderer.
+
+    Slides cycle every 12s (4s each with crossfades). Progress bar segments light up in turn.
+  -->
+  <defs>
+    <linearGradient id="al-edge" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#247bff"/>
+      <stop offset="1" stop-color="#ff354f"/>
+    </linearGradient>
+    <linearGradient id="al-cap-grad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#247bff"/>
+      <stop offset="1" stop-color="#ff354f"/>
+    </linearGradient>
+    <pattern id="al-dots" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="1.4" cy="1.4" r="1.15" fill="#1c2a49"/>
+    </pattern>
+  </defs>
+
+  <style>
+    text { font-family: 'Segoe UI', system-ui, -apple-system, Roboto, 'Helvetica Neue', Arial, sans-serif; }
+    .mono { font-family: ui-monospace, 'Cascadia Code', 'SF Mono', Menlo, Consolas, 'Liberation Mono', 'Courier New', monospace; }
+
+    .fade { animation: fadeIn 0.9s ease-out 0.3s backwards; }
+    @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+    .pop { transform-box: fill-box; transform-origin: 50% 50%; animation: popIn 0.8s cubic-bezier(0.34, 1.56, 0.64, 1) 1.05s backwards; }
+    @keyframes popIn { from { opacity: 0; transform: scale(0.6); } to { opacity: 1; transform: scale(1); } }
+
+    /* carousel slides: 12s cycle, 4s per slide. Static render shows slide 1 only. */
+    .slide-2, .slide-3 { opacity: 0; }
+    .slide-1 { animation: s1 12s linear 1.4s infinite; }
+    .slide-2 { animation: s2 12s linear 1.4s infinite; }
+    .slide-3 { animation: s3 12s linear 1.4s infinite; }
+    @keyframes s1 { 0%{opacity:1} 31%{opacity:1} 33%{opacity:0} 98%{opacity:0} 100%{opacity:1} }
+    @keyframes s2 { 0%{opacity:0} 31%{opacity:0} 33%{opacity:1} 64%{opacity:1} 66%{opacity:0} 100%{opacity:0} }
+    @keyframes s3 { 0%{opacity:0} 64%{opacity:0} 66%{opacity:1} 97%{opacity:1} 99%{opacity:0} 100%{opacity:0} }
+
+    /* progress bar segments — one lit at a time, matching slide windows */
+    .seg-1 { animation: p1 12s linear 1.4s infinite; }
+    .seg-2 { animation: p2 12s linear 1.4s infinite; }
+    .seg-3 { animation: p3 12s linear 1.4s infinite; }
+    .seg-4 { animation: p4 12s linear 1.4s infinite; }
+    @keyframes p1 { 0%{opacity:1} 31%{opacity:1} 33%{opacity:0.35} 98%{opacity:0.35} 100%{opacity:1} }
+    @keyframes p2 { 0%{opacity:0.35} 31%{opacity:0.35} 33%{opacity:1} 64%{opacity:1} 66%{opacity:0.35} 100%{opacity:0.35} }
+    @keyframes p3 { 0%{opacity:0.35} 64%{opacity:0.35} 66%{opacity:1} 97%{opacity:1} 99%{opacity:0.35} 100%{opacity:0.35} }
+    @keyframes p4 { 0%{opacity:0.35} 97%{opacity:0.35} 99%{opacity:1} 100%{opacity:1} }
+
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+
+  <!-- background -->
+  <rect width="1000" height="540" rx="18" fill="#070b16"/>
+  <rect width="1000" height="540" rx="18" fill="url(#al-dots)"/>
+  <rect x="1.5" y="1.5" width="997" height="537" rx="17" fill="none" stroke="url(#al-edge)" stroke-width="1.5" opacity="0.9"/>
+
+  <text x="70" y="72" font-size="26" font-weight="800" letter-spacing="1.5" fill="#eef2fa">WHAT I DO</text>
+  <text x="70" y="100" font-size="14" letter-spacing="2.2" fill="#ff354f">Capabilities</text>
+
+  <g transform="translate(70, 128)">
+    <!-- capability 1 -->
+    <rect x="0" y="22" width="12" height="12" rx="3" fill="url(#al-cap-grad)"/>
+    <text x="26" y="36" font-size="17" fill="#eef2fa">Websites &amp; Interfaces</text>
+    <text x="26" y="56" font-size="12" fill="#8b98b8">Responsive front-ends with clean, usable design.</text>
+
+    <!-- capability 2 -->
+    <rect x="0" y="98" width="12" height="12" rx="3" fill="url(#al-cap-grad)"/>
+    <text x="26" y="112" font-size="17" fill="#eef2fa">Mobile Apps</text>
+    <text x="26" y="132" font-size="12" fill="#8b98b8">Native-feeling experiences across devices.</text>
+
+    <!-- capability 3 -->
+    <rect x="0" y="174" width="12" height="12" rx="3" fill="url(#al-cap-grad)"/>
+    <text x="26" y="178" font-size="17" fill="#eef2fa">Penetration Testing</text>
+    <text x="26" y="198" font-size="12" fill="#8b98b8">Ethical hacking, recon, and vulnerability research.</text>
+
+    <!-- capability 4 -->
+    <rect x="0" y="250" width="12" height="12" rx="3" fill="url(#al-cap-grad)"/>
+    <text x="26" y="254" font-size="17" fill="#eef2fa">Visual Stories &amp; Editing</text>
+    <text x="26" y="274" font-size="12" fill="#8b98b8">Motion graphics and video that hold attention.</text>
+  </g>
+
+  <!-- carousel panel -->
+  <g class="pop">
+    <rect x="572" y="100" width="356" height="340" rx="16" fill="#0b1220"/>
+    <rect x="572" y="100" width="356" height="4" fill="url(#al-edge)"/>
+
+    <!-- slide titles -->
+    <g class="slide-1">
+      <text x="750" y="172" text-anchor="middle" font-size="21" font-weight="800" fill="#eef2fa">Coding &amp; Software Development</text>
+      <text x="750" y="210" text-anchor="middle" font-size="15" fill="#b9c6e2">Building secure, responsive web and mobile experiences.</text>
+    </g>
+    <g class="slide-2">
+      <text x="750" y="172" text-anchor="middle" font-size="21" font-weight="800" fill="#eef2fa">Cybersecurity &amp; Ethical Hacking</text>
+      <text x="750" y="210" text-anchor="middle" font-size="15" fill="#b9c6e2">Penetration testing, recon, and safe digital practices.</text>
+    </g>
+    <g class="slide-3">
+      <text x="750" y="172" text-anchor="middle" font-size="21" font-weight="800" fill="#eef2fa">Online Gaming</text>
+      <text x="750" y="210" text-anchor="middle" font-size="15" fill="#b9c6e2">Strategy, mechanics, and digital storytelling.</text>
+    </g>
+
+    <!-- slide visuals -->
+    <g class="slide-1">
+      <circle cx="750" cy="290" r="56" fill="#132040" stroke="#247bff" stroke-width="1.5"/>
+      <text x="750" y="296" text-anchor="middle" font-size="26" fill="#247bff">&#128187;</text>
+    </g>
+    <g class="slide-2">
+      <circle cx="750" cy="290" r="56" fill="#132040" stroke="#ff354f" stroke-width="1.5"/>
+      <text x="750" y="296" text-anchor="middle" font-size="26" fill="#ff354f">&#128269;</text>
+    </g>
+    <g class="slide-3">
+      <circle cx="750" cy="290" r="56" fill="#132040" stroke="#a78bfa" stroke-width="1.5"/>
+      <text x="750" y="296" text-anchor="middle" font-size="26" fill="#a78bfa">&#127918;</text>
+    </g>
+
+    <!-- progress bar -->
+    <rect x="592" y="412" width="316" height="8" rx="4" fill="#1c2a49"/>
+    <rect class="seg-1" x="592" y="412" width="79" height="8" rx="4" fill="#ff354f"/>
+    <rect class="seg-2" x="671" y="412" width="79" height="8" rx="4" fill="#247bff"/>
+    <rect class="seg-3" x="750" y="412" width="79" height="8" rx="4" fill="#a78bfa"/>
+    <rect class="seg-4" x="829" y="412" width="79" height="8" rx="4" fill="#ff354f"/>
+  </g>
+</svg>
